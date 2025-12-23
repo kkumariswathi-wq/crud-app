@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Edit Employee</h2>
+<form th:action="@{/addnewemp}" th:object="${employee}" method="post">
+    <input type="hidden" th:field="*{rollno}"><br><br>
+
+    Name: <input type="text" th:field="*{name}" required><br><br>
+    Branch: <input type="text" th:field="*{branch}" required><br><br>
+    Salary: <input type="number" th:field="*{salary}" required step="0.01"><br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>
